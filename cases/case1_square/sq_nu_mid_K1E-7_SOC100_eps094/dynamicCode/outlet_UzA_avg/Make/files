@@ -1,0 +1,6 @@
+/* dynamicCode:
+ * SHA1 = cf4631c25ad49667a51385af26c92b071dd6935d
+ */
+functionObjectTemplate.C
+
+LIB = $(PWD)/../platforms/$(WM_OPTIONS)/lib/liboutlet_UzA_avg_cf4631c25ad49667a51385af26c92b071dd6935d
